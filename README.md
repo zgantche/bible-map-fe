@@ -17,3 +17,5 @@ Frontend repository for Bible Map app
 2. add note to passage
 3. automatic tags 
 4. custom tags (tbd?)
+
+-test push
